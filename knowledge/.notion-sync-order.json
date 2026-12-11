@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T07:02:23.028Z",
+  "generatedAt": "2026-12-11T08:36:54.473Z",
   "source": "notion",
   "topicOrder": [
     "100 Days of MLOps",
@@ -38,7 +38,6 @@
       "Day 25: Expanding and Managing Disk Storage.md"
     ],
     "100 Days of Cloud (AWS)": [
-      "Day 12: Attach Volume to EC2 Instance.md",
       "Day 13: Create AMI from EC2 Instance.md",
       "Day 14: Terminate EC2 Instance.md",
       "Day 15: Create Volume Snapshot.md",
@@ -101,6 +100,7 @@
       "17. Laravel Testing.md"
     ],
     "Software Engineering": [
+      "1. System Design Tradeoffs (Monolith vs Microservices).md",
       "2. Transactional Consistency in Multi-Step Operations.md",
       "3. SOLID Principle.md",
       "4. ACID Properties.md",
